@@ -1,0 +1,8 @@
+
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; text-align: center; }
+header { background: #333; color: #fff; padding: 1em; }
+.game-card { display: inline-block; margin: 2em; }
+.game-card img { width: 240px; height: 180px; object-fit: cover; }
+.ad-top, .ad-bottom { margin: 1em 0; }
+.game-container { display: flex; justify-content: center; }
+footer { margin: 2em 0; font-size: 0.9em; color: #555; }
